@@ -53,3 +53,39 @@ footer {
   color: #666;
   font-size: 0.9rem;
 }
+
+#photos {
+  margin-top: 3rem;
+
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.photo-card {
+  background: #1e1e1e;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.photo-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+
+}
+.photo-card img:hover {
+  transform: scale(1.06);
+} 
+
+.photo-card figcaption {
+  padding: 0.65rem 0.85rem;
+  font-size: 0.9rem;
+  color: #ccc;
+}
